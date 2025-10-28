@@ -1,0 +1,1 @@
+export const metadata = { robots: { index:false, follow:false } }; export default function Gracias(){ return (<main className='container mt-10'><h1 className='text-2xl font-bold'>Gracias por tu compra</h1><a className='btn mt-4 inline-block' href='/'>Ir al inicio</a></main>) }

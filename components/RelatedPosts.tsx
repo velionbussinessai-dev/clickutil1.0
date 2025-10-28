@@ -1,0 +1,3 @@
+import Link from 'next/link'
+import { POSTS } from '@/lib/posts'
+export default function RelatedPosts({ slug, cat }:{ slug:string, cat:string }){ const rel=POSTS.filter(p=>p.slug!==slug&&p.cat===cat).slice(0,3); if(rel.length===0) return null; return (<div className='mt-10'><h3 className='text-lg font-semibold mb-2'>Te puede interesar</h3><div className='grid grid-cols-12 gap-4'>{rel.map(p=>(<article key={p.slug} className='card col-span-12 md:col-span-4'><img src={p.hero} alt={p.title} className='rounded-xl w-full h-32 object-cover' loading='lazy' /><h4 className='mt-2 font-medium'><Link href={`/post/${p.slug}`}>{p.title}</Link></h4></article>))}</div></div>) }

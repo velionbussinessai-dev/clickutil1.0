@@ -1,0 +1,1 @@
+export default function AdSlot({ className='' }:{ className?: string }){ return (<div className={`ad card min-h-[280px] ${className}`}><div className='text-slate-400 text-sm'>Espacio publicitario</div></div>) }

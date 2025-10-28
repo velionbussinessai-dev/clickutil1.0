@@ -1,0 +1,1 @@
+export const metadata={title:'Contacto — ClickÚtil',description:'Soporte, prensa y colaboraciones.'}; export default function Contacto(){return(<main className='container mt-8'><h1 className='text-3xl font-bold'>Contacto</h1><p className='text-slate-400 mt-3'>Escríbenos a <a className='underline' href='mailto:soporte@clickutil.eu'>soporte@clickutil.eu</a>.</p></main>)}

@@ -1,0 +1,1 @@
+export const metadata={title:'Términos y condiciones — ClickÚtil',description:'Condiciones de uso y suscripción.'}; export default function Term(){return(<main className='container mt-8'><h1 className='text-3xl font-bold'>Términos y condiciones</h1><p className='text-slate-400 mt-3'>Suscripción digital con renovación automática; cancelable en cualquier momento.</p></main>)}

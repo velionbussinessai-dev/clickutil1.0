@@ -1,0 +1,2 @@
+import Link from 'next/link'
+export default function PostCard({ p }:{ p:any }){ return (<article className='card col-span-12 md:col-span-6 lg:col-span-4'><img src={p.hero} alt={p.title} className='rounded-xl w-full h-40 object-cover' loading='lazy' /><h3 className='mt-3 font-semibold text-lg'><Link href={`/post/${p.slug}`}>{p.title}</Link></h3><p className='text-slate-400 text-sm mt-1'>{p.desc}</p><div className='text-slate-500 text-xs mt-2'>{p.cat} · {p.mins} min</div></article>) }

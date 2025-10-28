@@ -1,0 +1,1 @@
+export const metadata={title:'Sobre nosotros — ClickÚtil',description:'Quiénes somos y misión.'}; export default function Sobre(){return(<main className='container mt-8'><h1 className='text-3xl font-bold'>Sobre nosotros</h1><p className='text-slate-400 mt-3'>ClickÚtil es una publicación digital centrada en productividad práctica.</p></main>)}

@@ -1,0 +1,1 @@
+export const metadata={title:'Política de privacidad — ClickÚtil',description:'Tratamiento de datos, base legal y derechos.'}; export default function Priv(){return(<main className='container mt-8'><h1 className='text-3xl font-bold'>Política de privacidad</h1><p className='text-slate-400 mt-3'>Actuamos conforme al GDPR y la LOPDGDD. Contacto: soporte@clickutil.eu</p></main>)}

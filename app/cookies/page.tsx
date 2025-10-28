@@ -1,0 +1,1 @@
+export const metadata={title:'Política de cookies — ClickÚtil',description:'Uso de cookies y gestión.'}; export default function Cookies(){return(<main className='container mt-8'><h1 className='text-3xl font-bold'>Política de cookies</h1><p className='text-slate-400 mt-3'>Usamos cookies necesarias y, con tu permiso, analíticas y de publicidad.</p></main>)}

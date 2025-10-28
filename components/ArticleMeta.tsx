@@ -1,0 +1,1 @@
+export default function ArticleMeta({ date, readMins }:{ date:string, readMins:number }){ const d=new Date(date); const nice=d.toLocaleDateString('es-ES',{year:'numeric',month:'short',day:'2-digit'}); return <div className='text-slate-400 text-sm'>{nice} · {readMins} min de lectura</div> }
